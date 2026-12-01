@@ -15,8 +15,8 @@
 
 ## Featured Project
 
-🚀 [sublink-worker](https://github.com/7Sageer/sublink-worker)
-   A lightweight solution for subscription proxy link converter. Check it out!
+🚀 [kimi-code-cli](https://github.com/MoonshotAI/kimi-code)
+   — The Starting Point for Next-Gen Agents. Check it out!
 
 ## My Mantra
 
