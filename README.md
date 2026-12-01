@@ -28,7 +28,6 @@ Always pursuing knowledge, embracing innovation, and striving for excellence.
 
 - 🎮 Wild Hearthstone Player: Achieved top 5 rank in NA
 - 🌆 Urban explorer: Finding inspiration through city walks
-- 🐻 Winnie the Pooh fanatic
 
 ---
 
